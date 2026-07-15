@@ -2,4 +2,13 @@
 title: "About"
 ---
 
-About this site
+(Please customize for your own needs.) 
+
+# About this site
+
+This is a LLM wiki built with Quarto. 
+
+It serves as a proof of concept for a two-tier knowledge repository architecture, where the public Quarto workspace acts as an outward-facing research hub, while the private LLM-wiki functions as an isolated local vault. More details on the project can be found at <https://llm-wiki.footprints.cv/>.
+
+
+Contributor: [Han-Teng Liao](https://hanteng.sapiens.cv/).
