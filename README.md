@@ -8,7 +8,8 @@ A proof-of-concept configuration for a two-tier knowledge repository.
 - **Private Workspace (/brain):** Isolated local wiki (Markdown/Obsidian) for raw notes and sensitive datasets, completely protected via .gitignore.
 
 > [!WARNING]
-> **Work-in-Progress (WIP)** > This framework configuration is actively undergoing structural testing. Please be aware of potential breaking changes, layout regressions, or configuration validation risks during updates. Use in production with appropriate care.
+> **Work-in-Progress (WIP)** 
+> This framework configuration is actively undergoing structural testing. Please be aware of potential breaking changes, layout regressions, or configuration validation risks during updates. Use in production with appropriate care.
 
 ## Getting Started
 1. Click **Use this template** to generate a clean copy.
